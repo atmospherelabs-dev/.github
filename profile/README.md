@@ -51,7 +51,7 @@ We build open-source infrastructure that makes Zcash usable — for people who w
 
 Building in the open is the fastest path in: open a PR, or use the [builder intake](https://atmospherelabs.dev/careers) on our site.
 
-Questions: [code@atmospherelabs.dev](mailto:code@atmospherelabs.dev) · [contact@atmospherelabs.dev](mailto:contact@atmospherelabs.dev)
+Questions: [contact@atmospherelabs.dev](mailto:contact@atmospherelabs.dev)
 
 ---
 
