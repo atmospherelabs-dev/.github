@@ -22,7 +22,7 @@
 | **[CipherPay](https://www.cipherpay.app)** | Payments for shops, apps and AI agents. Customers pay in major coins, you receive shielded ZEC in your own wallet. | Live | [API](https://github.com/atmospherelabs-dev/cipherpay-api), [dashboard](https://github.com/atmospherelabs-dev/cipherpay-web) |
 | **[zipherd](https://zecblock.com/zipherd)** | Shielded wallet server for exchanges and mining pools. Speaks Bitcoin Core's JSON-RPC. | Early release, not audited | [server](https://github.com/atmospherelabs-dev/zipher-server) |
 | **[Zipher](https://zipher.to)** | A wallet you talk to. Shielded by default, keys on your device. | Open beta, not audited | [app](https://github.com/atmospherelabs-dev/zipher-app) |
-| **[CipherSwap](https://cipherswap.app)** | Swap from 15+ chains into shielded ZEC. No account to open. | Live | [app](https://github.com/Kenbak/cipherswap) |
+| **[CipherSwap](https://cipherswap.app)** | Swap from 15+ chains into shielded ZEC. No account to open. | Live | [app](https://github.com/atmospherelabs-dev/cipherswap) |
 
 ### Build with us
 
